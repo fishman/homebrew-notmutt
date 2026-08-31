@@ -5,8 +5,8 @@
 class NotmuttCli < Formula
   desc "Async terminal email client built on notmuch (CLI backend, Apache-clean)"
   homepage "https://github.com/fishman/notmutt"
-  url "https://github.com/fishman/notmutt/archive/refs/tags/v0.1.10.tar.gz"
-  sha256 "aee247d921bb9e25e15d343060a67b14efac674cdb0085b035388ab30481fc88"
+  url "https://github.com/fishman/notmutt/archive/refs/tags/v0.1.11.tar.gz"
+  sha256 "b66ffebd247e8f8cc35f60d7f0f99ddc4b4f9d6efcc78ee301286e547e481e6b"
   license "Apache-2.0"
   head "https://github.com/fishman/notmutt.git"
 
