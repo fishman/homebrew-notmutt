@@ -5,8 +5,8 @@
 class Notmutt < Formula
   desc "Async terminal email client built on notmuch (cgo backend)"
   homepage "https://github.com/fishman/notmutt"
-  url "https://github.com/fishman/notmutt/archive/refs/tags/v0.1.11.tar.gz"
-  sha256 "b66ffebd247e8f8cc35f60d7f0f99ddc4b4f9d6efcc78ee301286e547e481e6b"
+  url "https://github.com/fishman/notmutt/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "681bb0882294842a7df1a969d43a7043767adcc921dbdab7a0a7750ff83efa0f"
   license "GPL-3.0"
   head "https://github.com/fishman/notmutt.git"
 
@@ -17,7 +17,7 @@ class Notmutt < Formula
     ENV["CGO_CFLAGS"] = "-I#{Formula["notmuch"].opt_include}"
     ENV["CGO_LDFLAGS"] = "-L#{Formula["notmuch"].opt_lib}"
     cd "src" do
-      system "go", "build", "-tags", "lua mcp", "-o", bin/"notmutt", "."
+      system "go", "build", "-tags", "lua mcp crm", "-o", bin/"notmutt", "."
     end
   end
 
